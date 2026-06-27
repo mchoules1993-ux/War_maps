@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ww2-operation-bagration",
+    "warId": "ww2-europe",
+    "name": "Operation Bagration Advance",
+    "startDate": "1944-06-22",
+    "endDate": "1944-08-19",
+    "factionId": "allies",
+    "from": { "lat": 54.7, "lng": 27.5 },
+    "to": { "lat": 53.9, "lng": 27.57 },
+    "summary": "Major Soviet offensive that collapsed German Army Group Centre.",
+    "citations": [{ "id": "src-curated-ww2-movements", "name": "War Maps curated WWII movement sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": true }]
+  },
+  {
+    "id": "ww2-german-ardennes",
+    "warId": "ww2-europe",
+    "name": "Ardennes Counteroffensive",
+    "startDate": "1944-12-16",
+    "endDate": "1945-01-25",
+    "factionId": "axis",
+    "from": { "lat": 50.2, "lng": 6.0 },
+    "to": { "lat": 50.0, "lng": 5.7 },
+    "summary": "German winter counteroffensive in the Ardennes region.",
+    "citations": [{ "id": "src-curated-ww2-movements", "name": "War Maps curated WWII movement sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": true }]
+  },
+  {
+    "id": "vn-ho-chi-minh-trail",
+    "warId": "vietnam-war",
+    "name": "Ho Chi Minh Trail Logistics Expansion",
+    "startDate": "1965-01-01",
+    "endDate": "1969-12-31",
+    "factionId": "north-vietnam",
+    "from": { "lat": 18.1, "lng": 105.5 },
+    "to": { "lat": 14.4, "lng": 107.8 },
+    "route": [
+      { "lat": 18.1, "lng": 105.5 },
+      { "lat": 17.0, "lng": 106.1 },
+      { "lat": 16.0, "lng": 106.4 },
+      { "lat": 15.0, "lng": 107.0 },
+      { "lat": 14.4, "lng": 107.8 }
+    ],
+    "summary": "Sustained logistics movement through Laos and Cambodia into South Vietnam.",
+    "citations": [{ "id": "src-curated-vn-movements", "name": "War Maps curated Vietnam movement sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Route is simplified for PoC visualization." }]
+  },
+  {
+    "id": "vn-tet-coordinated-attacks",
+    "warId": "vietnam-war",
+    "name": "Tet Offensive Coordinated Attacks",
+    "startDate": "1968-01-30",
+    "endDate": "1968-03-28",
+    "factionId": "north-vietnam",
+    "from": { "lat": 16.4637, "lng": 107.5909 },
+    "to": { "lat": 10.8231, "lng": 106.6297 },
+    "route": [
+      { "lat": 16.4637, "lng": 107.5909 },
+      { "lat": 15.8794, "lng": 108.335 },
+      { "lat": 12.2388, "lng": 109.1967 },
+      { "lat": 10.8231, "lng": 106.6297 }
+    ],
+    "summary": "Coordinated attacks across urban and provincial centers during Tet shifted public perception of the war.",
+    "citations": [{ "id": "src-curated-vn-movements", "name": "War Maps curated Vietnam movement sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Route is simplified for PoC visualization." }]
+  },
+  {
+    "id": "vn-cambodian-incursion",
+    "warId": "vietnam-war",
+    "name": "Cambodian Incursion",
+    "startDate": "1970-04-29",
+    "endDate": "1970-07-22",
+    "factionId": "south-vietnam-us",
+    "from": { "lat": 10.8231, "lng": 106.6297 },
+    "to": { "lat": 11.5564, "lng": 104.9282 },
+    "route": [
+      { "lat": 10.8231, "lng": 106.6297 },
+      { "lat": 11.05, "lng": 106.1 },
+      { "lat": 11.3, "lng": 105.6 },
+      { "lat": 11.5564, "lng": 104.9282 }
+    ],
+    "summary": "US and South Vietnamese forces moved into Cambodia targeting cross-border base areas and logistics networks.",
+    "citations": [{ "id": "src-curated-vn-movements", "name": "War Maps curated Vietnam movement sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Route is simplified for PoC visualization." }]
+  },
+  {
+    "id": "vn-easter-offensive",
+    "warId": "vietnam-war",
+    "name": "Easter Offensive Axis of Advance",
+    "startDate": "1972-03-30",
+    "endDate": "1972-10-22",
+    "factionId": "north-vietnam",
+    "from": { "lat": 17.0, "lng": 106.7 },
+    "to": { "lat": 16.7, "lng": 107.1 },
+    "route": [
+      { "lat": 17.0, "lng": 106.7 },
+      { "lat": 16.95, "lng": 106.9 },
+      { "lat": 16.82, "lng": 107.0 },
+      { "lat": 16.7, "lng": 107.1 }
+    ],
+    "summary": "Conventional offensive across multiple fronts in 1972.",
+    "citations": [{ "id": "src-curated-vn-movements", "name": "War Maps curated Vietnam movement sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Route is simplified for PoC visualization." }]
+  },
+  {
+    "id": "vn-final-offensive",
+    "warId": "vietnam-war",
+    "name": "Final Offensive Toward Saigon",
+    "startDate": "1975-03-10",
+    "endDate": "1975-04-30",
+    "factionId": "north-vietnam",
+    "from": { "lat": 12.6667, "lng": 108.05 },
+    "to": { "lat": 10.8231, "lng": 106.6297 },
+    "route": [
+      { "lat": 12.6667, "lng": 108.05 },
+      { "lat": 11.9404, "lng": 108.4583 },
+      { "lat": 11.0042, "lng": 106.6583 },
+      { "lat": 10.8231, "lng": 106.6297 }
+    ],
+    "summary": "Rapid late-war advance following the collapse of South Vietnamese defenses in the Central Highlands.",
+    "citations": [{ "id": "src-curated-vn-movements", "name": "War Maps curated Vietnam movement sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Route is simplified for PoC visualization." }]
+  }
+]

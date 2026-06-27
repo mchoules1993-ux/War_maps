@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --background: #05070b;
+  --foreground: #e8f2ff;
+  --panel: #0b1220;
+  --panel-2: #0e182c;
+  --line: #1f3148;
+  --accent: #49d4ff;
+  --accent-2: #7be495;
+  --warn: #f59e0b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(73, 212, 255, 0.12), transparent 65%),
+    radial-gradient(1200px 700px at 95% 120%, rgba(123, 228, 149, 0.08), transparent 70%),
+    linear-gradient(180deg, #04070f 0%, #05070b 60%, #04060a 100%);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), "Segoe UI", Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+}
+
+.leaflet-container {
+  background: #04060a;
+}
+
+.wm-marker {
+  font-size: 18px;
+  filter: drop-shadow(0 0 6px currentColor);
+}
+
+.wm-panel {
+  border: 1px solid color-mix(in srgb, var(--line) 78%, transparent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--panel-2) 86%, black) 0%, color-mix(in srgb, var(--panel) 92%, black) 100%);
+  box-shadow: inset 0 1px 0 rgba(123, 228, 149, 0.06), 0 10px 30px rgba(1, 7, 15, 0.35);
+  border-radius: 6px;
+}
+
+.wm-panel-title {
+  color: #9ee8ff;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.wm-kicker {
+  color: var(--accent);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}

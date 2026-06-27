@@ -1,0 +1,30 @@
+{
+  "id": "battle-khe-sanh.operation-scotland.side-b.losses.killed.estimatedRange",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.operation-scotland.side-b",
+  "claimType": "loss-killed",
+  "status": "reviewed",
+  "claimStatus": "range",
+  "confidence": "low",
+  "proposedValue": {
+    "lossEstimate": {
+      "min": 10000,
+      "max": 15000,
+      "label": "USMC monograph estimate (killed)",
+      "status": "range",
+      "notes": "Estimated enemy killed range only."
+    }
+  },
+  "sourceRefs": [
+    "src-usmc-shore-khe-sanh-1969"
+  ],
+  "contextualSourceRefs": [
+    "src-usmc-callahan-khe-sanh-cas-2009",
+    "src-brush-khe-sanh-casualty-analysis-2007"
+  ],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Store as an estimated enemy killed range only. Do not convert to total enemy losses.",
+  "uncertaintyNotes": "Later analysis and North Vietnamese-source-based figures contest the 10,000–15,000 estimate."
+}

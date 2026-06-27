@@ -1,0 +1,227 @@
+[
+  {
+    "id": "cas-vn-tet-hue",
+    "targetType": "battle",
+    "targetId": "vn-tet-hue",
+    "scope": "battle-level",
+    "military": { "min": 8000, "max": 12000, "best": 10000, "status": "range" },
+    "civilian": { "min": 5000, "max": 6000, "best": 5800, "status": "range" },
+    "total": { "min": 13000, "max": 18000, "best": 15800, "status": "range" },
+    "status": "range",
+    "confidence": "medium",
+    "sources": [
+      { "name": "Curated Vietnam War casualty snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "note": "Battle-level estimates vary by source; stored as range." },
+      { "name": "U.S. and secondary historical summaries", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "note": "Used for prototype educational estimates, not authoritative totals." }
+    ],
+    "citations": [{ "id": "src-cas-vn-curated", "name": "War Maps curated Vietnam casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "uncertaintyNotes": "Prototype range pending replacement with vetted casualty dataset." }],
+    "notes": "Hue casualty estimates vary across military and civilian accounting. The range preserves uncertainty rather than presenting false precision."
+  },
+  {
+    "id": "cas-vn-khe-sanh",
+    "targetType": "battle",
+    "targetId": "vn-khe-sanh",
+    "scope": "battle-level",
+    "military": { "min": 14000, "max": 30000, "best": 27000, "status": "range" },
+    "civilian": { "min": 500, "max": 2000, "best": 1500, "status": "range" },
+    "total": { "min": 14500, "max": 32000, "best": 28500, "status": "range" },
+    "status": "range",
+    "confidence": "medium",
+    "sources": [
+      { "name": "Curated Vietnam War casualty snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "note": "Military estimates are contested because opposing-force losses were reported differently." }
+    ],
+    "citations": [{ "id": "src-cas-vn-curated", "name": "War Maps curated Vietnam casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "uncertaintyNotes": "Prototype range pending replacement with vetted casualty dataset." }],
+    "notes": "Khe Sanh casualty accounting is especially uncertain for opposing-force military losses. Civilian estimates are lower confidence because the battle occurred around a military base and surrounding areas."
+  },
+  {
+    "id": "cas-vn-xuan-loc",
+    "targetType": "battle",
+    "targetId": "vn-xuan-loc",
+    "scope": "battle-level",
+    "military": { "min": 6000, "max": 12000, "best": 10000, "status": "range" },
+    "civilian": { "min": 500, "max": 2000, "best": 1200, "status": "range" },
+    "total": { "min": 6500, "max": 14000, "best": 11200, "status": "range" },
+    "status": "range",
+    "confidence": "medium",
+    "sources": [
+      { "name": "Curated Vietnam War casualty snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "note": "Late-war estimates vary across South Vietnamese and North Vietnamese accounts." }
+    ],
+    "citations": [{ "id": "src-cas-vn-curated", "name": "War Maps curated Vietnam casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "uncertaintyNotes": "Prototype range pending replacement with vetted casualty dataset." }],
+    "notes": "Xuan Loc casualty figures are represented as ranges because estimates differ by side and by whether wounded are included."
+  },
+  {
+    "id": "cas-vn-gulf-tonkin",
+    "targetType": "event",
+    "targetId": "vn-gulf-tonkin",
+    "scope": "not-casualty-event",
+    "military": { "status": "unknown" },
+    "civilian": { "status": "unknown" },
+    "total": { "status": "unknown" },
+    "status": "unknown",
+    "confidence": "high",
+    "sources": [
+      { "name": "Curated event classification", "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin", "type": "curated-sample", "confidence": "high", "isEstimate": false, "note": "Political resolution event; not modeled as a casualty event." }
+    ],
+    "citations": [{ "id": "src-cas-non-casualty", "name": "War Maps non-casualty event classification", "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin", "type": "curated-sample", "confidence": "high", "isEstimate": false }],
+    "notes": "This is a political event, so casualty fields are intentionally unknown/not applicable for this point."
+  },
+  {
+    "id": "cas-vn-plain-of-jars",
+    "targetType": "event",
+    "targetId": "vn-plain-of-jars",
+    "scope": "campaign-level",
+    "military": { "min": 5000, "max": 20000, "status": "range" },
+    "civilian": { "status": "unknown" },
+    "total": { "min": 5000, "max": 20000, "status": "range" },
+    "status": "partial",
+    "confidence": "low",
+    "sources": [
+      { "name": "Curated Laos campaign snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "note": "Campaign-level estimate only; not precise event-level casualty accounting." }
+    ],
+    "citations": [{ "id": "src-cas-laos-curated", "name": "War Maps curated Laos casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted Laos dataset." }],
+    "notes": "The Plain of Jars campaigns are represented at campaign level. Civilian casualties are not reliably separated in the current open snapshot."
+  },
+  {
+    "id": "cas-vn-operation-menu",
+    "targetType": "event",
+    "targetId": "vn-operation-menu",
+    "scope": "campaign-level",
+    "military": { "status": "unknown" },
+    "civilian": { "min": 4000, "max": 150000, "status": "range" },
+    "total": { "min": 4000, "max": 150000, "status": "range" },
+    "status": "partial",
+    "confidence": "low",
+    "sources": [
+      { "name": "Curated Cambodia bombing snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "note": "Wide range reflects disputed estimates and campaign-level aggregation." }
+    ],
+    "citations": [{ "id": "src-cas-cambodia-curated", "name": "War Maps curated Cambodia casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted Cambodia dataset." }],
+    "notes": "Operation Menu casualty estimates are highly contested and are stored as a broad campaign-level range."
+  },
+  {
+    "id": "cas-vn-lam-son-719",
+    "targetType": "event",
+    "targetId": "vn-lam-son-719",
+    "scope": "campaign-level",
+    "military": { "min": 10000, "max": 25000, "best": 18000, "status": "range" },
+    "civilian": { "status": "unknown" },
+    "total": { "min": 10000, "max": 25000, "best": 18000, "status": "range" },
+    "status": "partial",
+    "confidence": "medium",
+    "sources": [
+      { "name": "Curated Laos campaign snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "note": "Military casualty estimates vary by side and source." }
+    ],
+    "citations": [{ "id": "src-cas-laos-curated", "name": "War Maps curated Laos casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted Laos dataset." }],
+    "notes": "Lam Son 719 is represented as a campaign-level military casualty estimate. Civilian casualties are not separated in the current snapshot."
+  },
+  {
+    "id": "cas-vn-paris-peace",
+    "targetType": "event",
+    "targetId": "vn-paris-peace",
+    "scope": "not-casualty-event",
+    "military": { "status": "unknown" },
+    "civilian": { "status": "unknown" },
+    "total": { "status": "unknown" },
+    "status": "unknown",
+    "confidence": "high",
+    "sources": [
+      { "name": "Curated event classification", "url": "https://history.state.gov/milestones/1969-1976/paris-peace", "type": "curated-sample", "confidence": "high", "isEstimate": false, "note": "Diplomatic event; not modeled as a casualty event." }
+    ],
+    "citations": [{ "id": "src-cas-non-casualty", "name": "War Maps non-casualty event classification", "url": "https://history.state.gov/milestones/1969-1976/paris-peace", "type": "curated-sample", "confidence": "high", "isEstimate": false }],
+    "notes": "The Paris Peace Accords are modeled as diplomatic context, not as a casualty-producing event."
+  },
+  {
+    "id": "cas-vn-saigon-evacuation",
+    "targetType": "event",
+    "targetId": "vn-saigon-evacuation",
+    "scope": "not-casualty-event",
+    "military": { "status": "unknown" },
+    "civilian": { "status": "unknown" },
+    "total": { "status": "unknown" },
+    "status": "unknown",
+    "confidence": "high",
+    "sources": [
+      { "name": "Curated event classification", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "high", "isEstimate": false, "note": "Evacuation/context event; not modeled as a casualty event." }
+    ],
+    "citations": [{ "id": "src-cas-non-casualty", "name": "War Maps non-casualty event classification", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "high", "isEstimate": false }],
+    "notes": "Operation Frequent Wind is included for social and political context. Casualties are not modeled for this point."
+  },
+  {
+    "id": "cas-vn-tet-coordinated-attacks",
+    "targetType": "movement",
+    "targetId": "vn-tet-coordinated-attacks",
+    "scope": "campaign-level",
+    "military": { "min": 45000, "max": 60000, "status": "range" },
+    "civilian": { "min": 14000, "max": 45000, "status": "range" },
+    "total": { "min": 59000, "max": 105000, "status": "range" },
+    "status": "range",
+    "confidence": "low",
+    "sources": [
+      { "name": "Curated Tet Offensive snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "note": "Campaign-level estimates vary widely and are not assigned to one city." }
+    ],
+    "citations": [{ "id": "src-cas-vn-curated", "name": "War Maps curated Vietnam casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted casualty dataset." }],
+    "notes": "Tet is represented as a campaign-level movement/event. Casualties should not be interpreted as the loss figure for the line geometry alone."
+  },
+  {
+    "id": "cas-vn-cambodian-incursion",
+    "targetType": "movement",
+    "targetId": "vn-cambodian-incursion",
+    "scope": "campaign-level",
+    "military": { "min": 7000, "max": 12000, "status": "range" },
+    "civilian": { "status": "unknown" },
+    "total": { "min": 7000, "max": 12000, "status": "range" },
+    "status": "partial",
+    "confidence": "low",
+    "sources": [
+      { "name": "Curated Cambodian Incursion snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "note": "Military estimates are broad; civilian casualties not reliably separated." }
+    ],
+    "citations": [{ "id": "src-cas-cambodia-curated", "name": "War Maps curated Cambodia casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted Cambodia dataset." }],
+    "notes": "This casualty estimate is campaign-level and should be read as contextual, not tied to a single route segment."
+  },
+  {
+    "id": "cas-vn-ho-chi-minh-trail",
+    "targetType": "movement",
+    "targetId": "vn-ho-chi-minh-trail",
+    "scope": "unknown",
+    "military": { "status": "unknown" },
+    "civilian": { "status": "unknown" },
+    "total": { "status": "unknown" },
+    "status": "unknown",
+    "confidence": "medium",
+    "sources": [
+      { "name": "Curated logistics route classification", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "note": "Route is logistics context; no single casualty figure applies." }
+    ],
+    "citations": [{ "id": "src-cas-route-classification", "name": "War Maps logistics route casualty classification", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": false }],
+    "notes": "This movement line represents a logistics network. Casualties are not assigned to the route as a single point estimate."
+  },
+  {
+    "id": "cas-vn-easter-offensive",
+    "targetType": "movement",
+    "targetId": "vn-easter-offensive",
+    "scope": "campaign-level",
+    "military": { "min": 40000, "max": 100000, "status": "range" },
+    "civilian": { "status": "unknown" },
+    "total": { "min": 40000, "max": 100000, "status": "range" },
+    "status": "partial",
+    "confidence": "low",
+    "sources": [
+      { "name": "Curated Easter Offensive snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "note": "Campaign-level range with uncertain civilian separation." }
+    ],
+    "citations": [{ "id": "src-cas-vn-curated", "name": "War Maps curated Vietnam casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted casualty dataset." }],
+    "notes": "The Easter Offensive estimate is broad because losses were distributed across multiple fronts and source categories."
+  },
+  {
+    "id": "cas-vn-final-offensive",
+    "targetType": "movement",
+    "targetId": "vn-final-offensive",
+    "scope": "campaign-level",
+    "military": { "min": 10000, "max": 30000, "status": "range" },
+    "civilian": { "status": "unknown" },
+    "total": { "min": 10000, "max": 30000, "status": "range" },
+    "status": "partial",
+    "confidence": "low",
+    "sources": [
+      { "name": "Curated Final Offensive snapshot", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "note": "Campaign-level range; civilian separation incomplete." }
+    ],
+    "citations": [{ "id": "src-cas-vn-curated", "name": "War Maps curated Vietnam casualty sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": true, "uncertaintyNotes": "Campaign-level estimate pending vetted casualty dataset." }],
+    "notes": "This estimate is campaign-level and reflects uncertainty during the war's final phase."
+  }
+]

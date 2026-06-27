@@ -1,0 +1,17 @@
+{
+  "id": "battle-khe-sanh.event.hill-881s.marines-wounded",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.hill-881s.side-a",
+  "claimType": "loss-wounded",
+  "status": "reviewed",
+  "claimStatus": "range",
+  "confidence": "medium",
+  "proposedValue": { "lossEstimate": { "min": 150, "label": "over 150", "status": "range" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level incident only; do not aggregate into battle-level totals.",
+  "uncertaintyNotes": "Source wording is 'over 150'; represented as lower-bound wounded estimate."
+}

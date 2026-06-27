@@ -1,0 +1,141 @@
+[
+  {
+    "id": "ww2-yalta",
+    "warId": "ww2-europe",
+    "name": "Yalta Conference",
+    "date": "1945-02-04",
+    "location": { "lat": 44.495, "lng": 34.166 },
+    "type": "diplomatic",
+    "summary": "Allied leadership conference on post-war governance in Europe.",
+    "citations": [{ "id": "src-curated-ww2-events", "name": "War Maps curated WWII event sample", "url": "https://history.state.gov/milestones/1937-1945/yalta-conf", "type": "curated-sample", "confidence": "medium", "isEstimate": false }]
+  },
+  {
+    "id": "ww2-ve-day",
+    "warId": "ww2-europe",
+    "name": "Victory in Europe Day",
+    "date": "1945-05-08",
+    "type": "political",
+    "summary": "Formal end of WWII in Europe following German surrender.",
+    "citations": [{ "id": "src-curated-ww2-events", "name": "War Maps curated WWII event sample", "url": "https://www.nationalww2museum.org/war/articles/victory-europe-day", "type": "curated-sample", "confidence": "medium", "isEstimate": false }]
+  },
+  {
+    "id": "ww2-war-bonds",
+    "warId": "ww2-europe",
+    "name": "War Bond Campaign Expansion",
+    "date": "1943-01-01",
+    "location": { "lat": 51.507, "lng": -0.127 },
+    "type": "economic",
+    "summary": "Expanded public financing campaigns to sustain wartime industry.",
+    "citations": [{ "id": "src-curated-ww2-events", "name": "War Maps curated WWII event sample", "url": "https://www.treasurydirect.gov/research-center/history-of-savings-bond/history/overview/", "type": "curated-sample", "confidence": "medium", "isEstimate": false }]
+  },
+  {
+    "id": "vn-gulf-tonkin",
+    "warId": "vietnam-war",
+    "name": "Gulf of Tonkin Resolution",
+    "date": "1964-08-07",
+    "location": { "lat": 20.6, "lng": 107.4 },
+    "type": "political",
+    "summary": "US congressional resolution that widened military authority.",
+    "overview": "The resolution gave the Johnson administration broad authority to escalate US involvement after reported naval incidents in the Gulf of Tonkin. In the app timeline, it marks the political transition from advisory involvement toward large-scale military commitment.",
+    "citations": [{ "id": "src-curated-vn-events", "name": "War Maps curated Vietnam event sample", "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin", "type": "curated-sample", "confidence": "medium", "isEstimate": false }]
+  },
+  {
+    "id": "vn-plain-of-jars",
+    "warId": "vietnam-war",
+    "name": "Plain of Jars Campaigns",
+    "date": "1964-05-01",
+    "location": { "lat": 19.45, "lng": 103.22 },
+    "type": "military",
+    "summary": "Contested campaigns in northern Laos tied to wider Indochina logistics and air operations.",
+    "overview": "The Plain of Jars became a strategic contest in Laos because it sat near routes and territory connected to North Vietnamese logistics. Including it prevents the Vietnam War view from treating the conflict as confined to Vietnam's borders.",
+    "citations": [{ "id": "src-curated-laos-events", "name": "War Maps curated Laos event sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": false, "uncertaintyNotes": "Campaign framing is curated and should be replaced by vetted Laos-specific source records." }]
+  },
+  {
+    "id": "vn-operation-menu",
+    "warId": "vietnam-war",
+    "name": "Operation Menu Bombing Campaign",
+    "date": "1969-03-18",
+    "location": { "lat": 12.5657, "lng": 104.991 },
+    "type": "military",
+    "summary": "US bombing campaign in Cambodia against suspected cross-border base areas.",
+    "overview": "The campaign reflected the war's expansion into Cambodia and the importance of sanctuaries and logistics corridors outside South Vietnam. It also deepened political controversy over the regional scope of the conflict.",
+    "citations": [{ "id": "src-curated-cambodia-events", "name": "War Maps curated Cambodia event sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": false, "uncertaintyNotes": "Campaign framing is curated and should be replaced by vetted Cambodia-specific source records." }]
+  },
+  {
+    "id": "vn-lam-son-719",
+    "warId": "vietnam-war",
+    "name": "Operation Lam Son 719",
+    "date": "1971-02-08",
+    "location": { "lat": 16.62, "lng": 106.7 },
+    "type": "military",
+    "summary": "South Vietnamese operation into Laos targeting Ho Chi Minh Trail logistics.",
+    "overview": "Lam Son 719 shows how logistics routes in Laos shaped military planning. It is useful in War Maps because troop movement, supply networks, and political constraints intersect in one event.",
+    "citations": [{ "id": "src-curated-laos-events", "name": "War Maps curated Laos event sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "low", "isEstimate": false, "uncertaintyNotes": "Campaign framing is curated and should be replaced by vetted Laos-specific source records." }]
+  },
+  {
+    "id": "vn-paris-peace",
+    "warId": "vietnam-war",
+    "name": "Paris Peace Accords",
+    "date": "1973-01-27",
+    "location": { "lat": 48.8566, "lng": 2.3522 },
+    "type": "diplomatic",
+    "summary": "Agreement aimed at ending direct US military involvement.",
+    "overview": "The Paris Peace Accords marked a diplomatic effort to end US combat involvement and arrange prisoner returns. The agreement did not end fighting in Indochina, making it an important context point rather than a simple endpoint.",
+    "citations": [{ "id": "src-curated-vn-events", "name": "War Maps curated Vietnam event sample", "url": "https://history.state.gov/milestones/1969-1976/paris-peace", "type": "curated-sample", "confidence": "medium", "isEstimate": false }]
+  },
+  {
+    "id": "vn-saigon-evacuation",
+    "warId": "vietnam-war",
+    "name": "Operation Frequent Wind",
+    "date": "1975-04-29",
+    "location": { "lat": 10.8231, "lng": 106.6297 },
+    "type": "social",
+    "summary": "Large-scale helicopter evacuation in Saigon before city capture.",
+    "overview": "Operation Frequent Wind was the final evacuation of US personnel and many South Vietnamese allies from Saigon. It gives the timeline a social and political endpoint, not only a battlefield conclusion.",
+    "citations": [{ "id": "src-curated-vn-events", "name": "War Maps curated Vietnam event sample", "url": "https://www.archives.gov/research/vietnam-war", "type": "curated-sample", "confidence": "medium", "isEstimate": false }]
+  },
+  {
+    "id": "vn-geneva-accords",
+    "warId": "vietnam-war",
+    "name": "Geneva Accords Context",
+    "date": "1954-07-21",
+    "location": { "lat": 46.2044, "lng": 6.1432 },
+    "type": "diplomatic",
+    "summary": "Diplomatic settlement after the First Indochina War that shaped the later Vietnam War timeline.",
+    "overview": "The Geneva settlement is included as pre-war context because it shaped the division, political expectations, and diplomatic vocabulary that later framed the Vietnam War. This prototype record is intentionally marked as contextual and source-dependent. A production version should connect the point to official conference documents, Vietnamese sources, French records, and academic accounts that explain how different parties interpreted the agreements. It should also distinguish the diplomatic event from later military decisions. In War Maps, the record helps users understand why the timeline begins before major U.S. ground combat and why later political events cannot be read only through battlefield markers.",
+    "citations": [{ "id": "src-academic-books-datasets", "name": "Academic books and datasets placeholder", "url": "https://www.worldcat.org/", "type": "academic-dataset", "confidence": "medium", "isEstimate": false, "contested": true, "methodologyNotes": "Placeholder for future scholarly and official conference source comparison.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "vn-us-marines-da-nang",
+    "warId": "vietnam-war",
+    "name": "U.S. Marines Land at Da Nang",
+    "date": "1965-03-08",
+    "location": { "lat": 16.0544, "lng": 108.2022 },
+    "type": "military",
+    "summary": "Arrival of U.S. Marine units at Da Nang, marking a visible escalation of U.S. ground involvement.",
+    "overview": "The Da Nang landing is a useful map point because it marks the transition from advisory and air-support roles toward a more visible U.S. ground presence. The point should ultimately be sourced to official military records, archival photographs, government timelines, and Vietnamese accounts of local impact. The current prototype treats it as a curated contextual event rather than a casualty-bearing battle point. It belongs in the source-first model because escalation claims are often simple in summaries but require careful sourcing when connected to political decisions, local security conditions, and subsequent troop deployments. Future imports should attach unit records, document identifiers, and contested interpretations where appropriate.",
+    "citations": [{ "id": "src-nara-vietnam-war-guide", "name": "U.S. National Archives: Vietnam War records guide", "url": "https://www.archives.gov/research/vietnam-war", "type": "official-archive", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for future NARA and military unit record citations.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "vn-vietnamization",
+    "warId": "vietnam-war",
+    "name": "Vietnamization Policy Announced",
+    "date": "1969-06-08",
+    "location": { "lat": 10.8231, "lng": 106.6297 },
+    "type": "political",
+    "summary": "Policy shift toward transferring combat responsibility to South Vietnamese forces.",
+    "overview": "Vietnamization is included as a political and military transition point rather than a single battle. It affected troop levels, operational planning, casualty exposure, and diplomatic framing. The record should later be tied to official U.S. policy records, South Vietnamese government records where available, and academic datasets that track troop levels over time. Because the policy's meaning and effectiveness are debated, the source model marks it as context requiring comparison rather than a simple factual marker. In the map interface, it explains why movement lines and casualty patterns after 1969 should be read alongside changes in command responsibility and public pressure over the war.",
+    "citations": [{ "id": "src-academic-books-datasets", "name": "Academic books and datasets placeholder", "url": "https://www.worldcat.org/", "type": "academic-dataset", "confidence": "medium", "isEstimate": false, "contested": true, "methodologyNotes": "Placeholder for policy records and scholarly comparison.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "vn-pow-mia-context",
+    "warId": "vietnam-war",
+    "name": "POW/MIA Records Context",
+    "date": "1973-02-12",
+    "location": { "lat": 21.0278, "lng": 105.8342 },
+    "type": "social",
+    "summary": "Return and accounting context for prisoners of war and missing personnel after the Paris Peace Accords.",
+    "overview": "POW/MIA context is represented as a social and archival source point because individual records require careful treatment and should not be collapsed into generic casualty figures. The future data layer should connect this event to normalized records from official POW/MIA databases, archive collections, and manually curated source notes. The prototype intentionally avoids listing personal records or implying completeness. In War Maps, this point reminds users that the war's human consequences include missing-person accounting, family records, diplomatic obligations, and long-running archival work. It also tests how the app can display non-battle historical data with source labels and uncertainty notes.",
+    "citations": [{ "id": "src-loc-pow-mia", "name": "Library of Congress POW/MIA database placeholder", "url": "https://www.loc.gov/", "type": "official-archive", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for future curated POW/MIA archive references.", "dateAccessed": "2026-05-26" }]
+  }
+]

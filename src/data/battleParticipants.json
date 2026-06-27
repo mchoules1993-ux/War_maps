@@ -1,0 +1,161 @@
+[
+  {
+    "id": "part-vn-tet-hue-nva-vc",
+    "warId": "vietnam-war",
+    "recordType": "battle",
+    "recordId": "vn-tet-hue",
+    "sideName": "North Vietnamese and Viet Cong forces",
+    "sideShortName": "NVA/VC",
+    "allianceGroup": "north-vietnam",
+    "politicalLeaders": [{ "name": "Placeholder pending source review", "role": "political leadership not yet curated", "countryOrFaction": "North Vietnam / Viet Cong" }],
+    "commanders": [{ "name": "Unknown in current curated sample", "role": "unknown", "countryOrFaction": "North Vietnam / Viet Cong", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "units": [{ "name": "Units not yet source-reviewed", "countryOrFaction": "North Vietnam / Viet Cong" }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Use the aggregate casualty estimate only until side-specific records are curated." },
+      "civilianCasualties": { "status": "unknown", "label": "Not side-attributed", "notes": "Civilian casualties are not assigned to a participant side in the current sample." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-nara-vietnam-war-guide"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": false,
+    "uncertaintyNotes": "Participant-side losses and commanders are placeholders pending vetted source review."
+  },
+  {
+    "id": "part-vn-tet-hue-us-arvn",
+    "warId": "vietnam-war",
+    "recordType": "battle",
+    "recordId": "vn-tet-hue",
+    "sideName": "U.S. and South Vietnamese forces",
+    "sideShortName": "US/ARVN",
+    "allianceGroup": "south-vietnam-us",
+    "politicalLeaders": [{ "name": "Placeholder pending source review", "role": "political leadership not yet curated", "countryOrFaction": "United States / South Vietnam" }],
+    "commanders": [{ "name": "Unknown in current curated sample", "role": "unknown", "countryOrFaction": "United States / South Vietnam", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "units": [{ "name": "Units not yet source-reviewed", "countryOrFaction": "United States / South Vietnam" }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Use the aggregate casualty estimate only until side-specific records are curated." },
+      "civilianCasualties": { "status": "unknown", "label": "Not side-attributed", "notes": "Civilian casualties are not assigned to a participant side in the current sample." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-dcas-vietnam-conflict-extract", "src-nara-vietnam-war-guide"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": false,
+    "uncertaintyNotes": "Participant-side losses and commanders are placeholders pending vetted source review."
+  },
+  {
+    "id": "part-vn-khe-sanh-nva",
+    "warId": "vietnam-war",
+    "recordType": "battle",
+    "recordId": "vn-khe-sanh",
+    "sideName": "North Vietnamese forces",
+    "sideShortName": "NVA",
+    "allianceGroup": "north-vietnam",
+    "commanders": [{ "name": "Võ Nguyên Giáp", "role": "General", "countryOrFaction": "North Vietnam", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Side-specific totals are not reviewed in this local PoC record." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-nara-vietnam-war-guide"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": true,
+    "uncertaintyNotes": "Reported losses for this battle are contested; this side row is a placeholder only."
+  },
+  {
+    "id": "part-vn-khe-sanh-us",
+    "warId": "vietnam-war",
+    "recordType": "battle",
+    "recordId": "vn-khe-sanh",
+    "sideName": "U.S. and allied forces",
+    "sideShortName": "US/allied",
+    "allianceGroup": "south-vietnam-us",
+    "commanders": [{ "name": "William Westmoreland", "role": "General", "countryOrFaction": "United States / allies", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Side-specific totals are not reviewed in this local PoC record." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-dcas-vietnam-conflict-extract", "src-nara-vietnam-war-guide"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": true,
+    "uncertaintyNotes": "Reported losses for this battle are contested; this side row is a placeholder only."
+  },
+  {
+    "id": "part-vn-xuan-loc-pavn",
+    "warId": "vietnam-war",
+    "recordType": "battle",
+    "recordId": "vn-xuan-loc",
+    "sideName": "People's Army of Vietnam forces",
+    "sideShortName": "PAVN",
+    "allianceGroup": "north-vietnam",
+    "commanders": [{ "name": "Unknown in current curated sample", "role": "unknown", "countryOrFaction": "North Vietnam", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Side-specific totals are not reviewed in this local PoC record." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-nara-vietnam-war-guide"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": true,
+    "uncertaintyNotes": "Participant-side figures are placeholders pending vetted source review."
+  },
+  {
+    "id": "part-vn-xuan-loc-arvn",
+    "warId": "vietnam-war",
+    "recordType": "battle",
+    "recordId": "vn-xuan-loc",
+    "sideName": "Army of the Republic of Vietnam forces",
+    "sideShortName": "ARVN",
+    "allianceGroup": "south-vietnam-us",
+    "commanders": [{ "name": "Unknown in current curated sample", "role": "unknown", "countryOrFaction": "South Vietnam", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Side-specific totals are not reviewed in this local PoC record." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-nara-vietnam-war-guide"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": true,
+    "uncertaintyNotes": "Participant-side figures are placeholders pending vetted source review."
+  },
+  {
+    "id": "part-vn-operation-menu-us",
+    "warId": "vietnam-war",
+    "recordType": "historicalEvent",
+    "recordId": "vn-operation-menu",
+    "sideName": "U.S. air campaign forces",
+    "sideShortName": "U.S.",
+    "allianceGroup": "south-vietnam-us",
+    "commanders": [{ "name": "Unknown in current curated sample", "role": "unknown", "countryOrFaction": "United States", "notes": "Commander metadata requires reviewed source-level evidence." }],
+    "losses": {
+      "aircraftLost": { "status": "unknown", "label": "Not reviewed", "notes": "Equipment losses are not curated in the current local sample." },
+      "civilianCasualties": { "status": "unknown", "label": "Not reviewed", "notes": "Civilian casualty attribution requires reviewed Cambodia-specific sources." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-nara-vietnam-war-guide", "src-vietnamese-official-placeholder"],
+    "confidence": "low",
+    "isEstimate": true,
+    "isContested": true,
+    "uncertaintyNotes": "Cambodia campaign participant and loss data is placeholder-only pending vetted sources."
+  },
+  {
+    "id": "part-vn-saigon-evacuation-us-sv",
+    "warId": "vietnam-war",
+    "recordType": "historicalEvent",
+    "recordId": "vn-saigon-evacuation",
+    "sideName": "Evacuation forces and South Vietnamese evacuees",
+    "sideShortName": "Evacuation",
+    "allianceGroup": "south-vietnam-us",
+    "commanders": [{ "name": "Unknown in current curated sample", "role": "unknown", "countryOrFaction": "United States / South Vietnam", "notes": "Operational leadership metadata requires reviewed source-level evidence." }],
+    "losses": {
+      "totalMilitaryCasualties": { "status": "unknown", "label": "Not casualty event", "notes": "This event is classified as context in the casualty snapshot." }
+    },
+    "sourceRefs": ["src-war-maps-participant-placeholder"],
+    "contextualSourceRefs": ["src-nara-vietnam-war-guide", "src-loc-pow-mia"],
+    "confidence": "low",
+    "isEstimate": false,
+    "isContested": false,
+    "uncertaintyNotes": "Leadership and participant details are placeholders pending reviewed archival records."
+  }
+]

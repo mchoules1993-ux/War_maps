@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.1968-04-05-hill-471.marines-medevaced-total",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.1968-04-05-hill-471.side-a",
+  "claimType": "loss-total-military",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 57, "status": "known", "label": "total Marines medevaced with shelling footnote" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level medevaced total with footnote context only; do not aggregate into battle-level totals."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.hill-881s.marines-killed",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.hill-881s.side-a",
+  "claimType": "loss-killed",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 40, "status": "known", "label": "Hill 881S throughout siege" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level incident only; do not aggregate into battle-level totals."
+}

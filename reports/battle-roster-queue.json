@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-05-26T12:44:19.287Z",
+  "warsWithTooFewBattles": [
+    {
+      "warId": "ww2-europe",
+      "battleCount": 3
+    },
+    {
+      "warId": "vietnam-war",
+      "battleCount": 3
+    }
+  ],
+  "researchTargetsNotMapVisible": [],
+  "seedsMissingDate": [],
+  "seedsMissingCoordinates": [],
+  "seedsMissingSourceRefs": [],
+  "seedsReadyForPromotion": [],
+  "existingMapBattlesMissingEvidencePackets": [
+    "ww2-stalingrad",
+    "ww2-normandy",
+    "ww2-berlin",
+    "vn-tet-hue",
+    "vn-khe-sanh",
+    "vn-xuan-loc"
+  ]
+}

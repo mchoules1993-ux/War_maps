@@ -1,0 +1,24 @@
+{
+  "id": "battle-khe-sanh.operation-scotland.side-a.losses.wounded.minor",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.operation-scotland.side-a",
+  "claimType": "loss-wounded",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": {
+    "lossEstimate": {
+      "value": 816,
+      "label": "minor",
+      "status": "known"
+    }
+  },
+  "sourceRefs": [
+    "src-usmc-shore-khe-sanh-1969"
+  ],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Operation Scotland minor wounded only."
+}

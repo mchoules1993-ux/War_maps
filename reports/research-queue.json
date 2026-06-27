@@ -1,0 +1,890 @@
+{
+  "generatedAt": "2026-05-26T12:30:14.133Z",
+  "summary": {
+    "claimsNeedingResearch": 88,
+    "reviewedPacketPresent": 0,
+    "totalClaims": 88
+  },
+  "claims": [
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-participant",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-commander",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-leader",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-unit",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-killed",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-wounded",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-missing",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-captured",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-total-military",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-civilian",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-civilian",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-nva-vc-loss-equipment",
+      "participantSideId": "part-vn-tet-hue-nva-vc",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-nva-vc-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-participant",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-commander",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-leader",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-unit",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-killed",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-wounded",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-missing",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-captured",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-total-military",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-civilian",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-civilian",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-tet-hue-us-arvn-loss-equipment",
+      "participantSideId": "part-vn-tet-hue-us-arvn",
+      "targetType": "battle",
+      "targetId": "vn-tet-hue",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-tet-hue-us-arvn-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-participant",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-commander",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-leader",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-unit",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-killed",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-wounded",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-missing",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-captured",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-total-military",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-civilian",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-civilian",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-nva-loss-equipment",
+      "participantSideId": "part-vn-khe-sanh-nva",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-nva-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-participant",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-commander",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-leader",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-unit",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-killed",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-wounded",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-missing",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-captured",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-total-military",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-civilian",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-civilian",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-khe-sanh-us-loss-equipment",
+      "participantSideId": "part-vn-khe-sanh-us",
+      "targetType": "battle",
+      "targetId": "vn-khe-sanh",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-khe-sanh-us-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-participant",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-commander",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-leader",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-unit",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-killed",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-wounded",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-missing",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-captured",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-total-military",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-civilian",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-civilian",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-pavn-loss-equipment",
+      "participantSideId": "part-vn-xuan-loc-pavn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-pavn-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-participant",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-commander",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-leader",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-unit",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-killed",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-wounded",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-missing",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-captured",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-total-military",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-civilian",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-civilian",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-xuan-loc-arvn-loss-equipment",
+      "participantSideId": "part-vn-xuan-loc-arvn",
+      "targetType": "battle",
+      "targetId": "vn-xuan-loc",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-xuan-loc-arvn-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-participant",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-commander",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-leader",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-unit",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-killed",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-wounded",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-missing",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-captured",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-total-military",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-total-military",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-civilian",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-civilian",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-operation-menu-us-loss-equipment",
+      "participantSideId": "part-vn-operation-menu-us",
+      "targetType": "historicalEvent",
+      "targetId": "vn-operation-menu",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-operation-menu-us-loss-equipment.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-participant",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "participant",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-participant.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-commander",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "commander",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-commander.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-leader",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "leader",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-leader.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-unit",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "unit",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-unit.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-killed",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-killed",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-killed.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-wounded",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-wounded",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-wounded.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-missing",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-missing",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-missing.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-captured",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-captured",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-captured.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-total-military",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-total-military",
+      "currentStatus": "unknown",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-total-military.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-civilian",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-civilian",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-civilian.json"
+    },
+    {
+      "id": "pkt-part-vn-saigon-evacuation-us-sv-loss-equipment",
+      "participantSideId": "part-vn-saigon-evacuation-us-sv",
+      "targetType": "historicalEvent",
+      "targetId": "vn-saigon-evacuation",
+      "claimType": "loss-equipment",
+      "currentStatus": "not-reviewed",
+      "priority": "placeholder",
+      "suggestedPacketPath": "src/data/research/evidencePackets/pkt-part-vn-saigon-evacuation-us-sv-loss-equipment.json"
+    }
+  ]
+}

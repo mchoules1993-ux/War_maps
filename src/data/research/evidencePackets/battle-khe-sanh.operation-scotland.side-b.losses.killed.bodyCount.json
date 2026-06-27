@@ -1,0 +1,26 @@
+{
+  "id": "battle-khe-sanh.operation-scotland.side-b.losses.killed.bodyCount",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.operation-scotland.side-b",
+  "claimType": "loss-killed",
+  "status": "reviewed",
+  "claimStatus": "contested",
+  "confidence": "medium",
+  "proposedValue": {
+    "lossEstimate": {
+      "value": 1602,
+      "label": "body count",
+      "status": "contested",
+      "notes": "Counted enemy bodies only; not full enemy killed total."
+    }
+  },
+  "sourceRefs": [
+    "src-usmc-shore-khe-sanh-1969"
+  ],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Counted enemy bodies only. Do not display as full enemy killed total.",
+  "uncertaintyNotes": "The same source says total enemy deaths were probably higher."
+}

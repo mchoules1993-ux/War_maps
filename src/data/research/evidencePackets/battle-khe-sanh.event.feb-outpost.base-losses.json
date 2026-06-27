@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.feb-outpost.base-losses",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.feb-outpost.side-a",
+  "claimType": "loss-total-military",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 11, "status": "known", "label": "base losses (5 killed, 6 wounded)" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level incident only; do not aggregate into battle-level totals."
+}

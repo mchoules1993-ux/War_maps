@@ -1,0 +1,1231 @@
+{
+  "wars": [
+    {
+      "id": "ww2-europe",
+      "name": "World War II (Europe)",
+      "startDate": "1939-09-01",
+      "endDate": "1945-05-08",
+      "description": "European theater subset focused on major campaigns, costs, and political milestones.",
+      "mapCenter": [
+        50.1,
+        13.4
+      ],
+      "mapZoom": 4,
+      "factions": [
+        {
+          "id": "allies",
+          "name": "Allies",
+          "color": "#4fd1c5"
+        },
+        {
+          "id": "axis",
+          "name": "Axis",
+          "color": "#f87171"
+        }
+      ]
+    },
+    {
+      "id": "vietnam-war",
+      "name": "Vietnam War",
+      "startDate": "1955-11-01",
+      "endDate": "1975-04-30",
+      "description": "Focused Vietnam War timeline with key offensives, social impact, and diplomatic events.",
+      "mapCenter": [
+        15.5,
+        107.8
+      ],
+      "mapZoom": 5,
+      "factions": [
+        {
+          "id": "north-vietnam",
+          "name": "North Vietnam",
+          "color": "#f87171"
+        },
+        {
+          "id": "south-vietnam-us",
+          "name": "South Vietnam / US",
+          "color": "#60a5fa"
+        }
+      ]
+    }
+  ],
+  "battles": [
+    {
+      "id": "vn-tet-hue",
+      "warId": "vietnam-war",
+      "name": "Battle of Hue",
+      "date": "1968-01-31",
+      "location": {
+        "lat": 16.4637,
+        "lng": 107.5909
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Urban campaign during the Tet Offensive with heavy destruction and casualties.",
+      "militaryCasualties": 10000,
+      "civilianCasualties": 5800,
+      "financialCostEstimateUsd": 420000000,
+      "weaponsUsed": [
+        "ak47",
+        "m16",
+        "m48-patton"
+      ],
+      "outcome": "South Vietnam / US tactical control restored"
+    },
+    {
+      "id": "vn-khe-sanh",
+      "warId": "vietnam-war",
+      "name": "Battle of Khe Sanh",
+      "date": "1968-01-21",
+      "location": {
+        "lat": 16.635,
+        "lng": 106.73
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Prolonged siege and bombardment around a remote US Marine combat base.",
+      "militaryCasualties": 27000,
+      "civilianCasualties": 1500,
+      "financialCostEstimateUsd": 510000000,
+      "weaponsUsed": [
+        "b52",
+        "m16",
+        "ak47"
+      ],
+      "outcome": "Contested; base later abandoned"
+    },
+    {
+      "id": "vn-xuan-loc",
+      "warId": "vietnam-war",
+      "name": "Battle of Xuan Loc",
+      "date": "1975-04-09",
+      "location": {
+        "lat": 10.93,
+        "lng": 107.24
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Final major defensive battle before the fall of Saigon.",
+      "militaryCasualties": 10000,
+      "civilianCasualties": 1200,
+      "financialCostEstimateUsd": 180000000,
+      "weaponsUsed": [
+        "t54",
+        "m41-walker-bulldog",
+        "rpg7"
+      ],
+      "outcome": "North Vietnamese breakthrough"
+    },
+    {
+      "id": "wd-Q247253",
+      "warId": "vietnam-war",
+      "name": "Battle of Khe Sanh",
+      "date": "1968-01-21",
+      "location": {
+        "lat": 16.653888888,
+        "lng": 106.724166666
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q247253",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q247395",
+      "warId": "vietnam-war",
+      "name": "Battle of Hamburger Hill",
+      "date": "1969-05-10",
+      "location": {
+        "lat": 16.253055555,
+        "lng": 107.174722222
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q247395",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3613395.8333333298
+    },
+    {
+      "id": "wd-Q259526",
+      "warId": "vietnam-war",
+      "name": "Battle of Long Tan",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 10.553888888,
+        "lng": 107.258888888
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q259526",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q280468",
+      "warId": "vietnam-war",
+      "name": "Battle of Ap Bac",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 10.438333333,
+        "lng": 106.195277777
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q280468",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q378392",
+      "warId": "vietnam-war",
+      "name": "Battle of A Shau",
+      "date": "1966-03-09",
+      "location": {
+        "lat": 16.2593,
+        "lng": 107.213
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q378392",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q482402",
+      "warId": "vietnam-war",
+      "name": "Gulf of Tonkin incident",
+      "date": "1964-08-02",
+      "location": {
+        "lat": 19.7,
+        "lng": 106.767
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q482402",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q482456",
+      "warId": "vietnam-war",
+      "name": "Fall of Saigon",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 10.778055555,
+        "lng": 106.696111111
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q482456",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q487076",
+      "warId": "vietnam-war",
+      "name": "Battle of Xuan Loc",
+      "date": "1975-04-09",
+      "location": {
+        "lat": 10.923333333,
+        "lng": 107.239166666
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q487076",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q550500",
+      "warId": "vietnam-war",
+      "name": "Battle of Nam Dong",
+      "date": "1964-07-05",
+      "location": {
+        "lat": 16.1175,
+        "lng": 107.678
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q550500",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q692885",
+      "warId": "vietnam-war",
+      "name": "Operation Ivory Coast",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 21.144355555,
+        "lng": 105.495880555
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q692885",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q697053",
+      "warId": "vietnam-war",
+      "name": "Battle of Hue",
+      "date": "1968-01-30",
+      "location": {
+        "lat": 16.4675,
+        "lng": 107.58
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q697053",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q714749",
+      "warId": "vietnam-war",
+      "name": "Battle of Ia Drang",
+      "date": "1965-11-14",
+      "location": {
+        "lat": 13.58333333,
+        "lng": 107.71666667
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q714749",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q784397",
+      "warId": "vietnam-war",
+      "name": "Battle of the Paracel Islands",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 16.5,
+        "lng": 111.633333333
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q784397",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q901263",
+      "warId": "vietnam-war",
+      "name": "Battle of Dak To",
+      "date": "1967-11-03",
+      "location": {
+        "lat": 14.651111111,
+        "lng": 107.798611111
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q901263",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3554479.1666666702
+    },
+    {
+      "id": "wd-Q1320031",
+      "warId": "vietnam-war",
+      "name": "Battle of Binh Gia",
+      "date": "1964-12-28",
+      "location": {
+        "lat": 10.65,
+        "lng": 107.28333333
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q1320031",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q1477118",
+      "warId": "vietnam-war",
+      "name": "Operation Starlite",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 15.299,
+        "lng": 108.84
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q1477118",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q1678423",
+      "warId": "vietnam-war",
+      "name": "Battle of FSB Mary Ann",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 15.3056,
+        "lng": 108.11
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q1678423",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q1760855",
+      "warId": "vietnam-war",
+      "name": "Battle of Đồng Hới",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 17.48305556,
+        "lng": 106.59972222
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q1760855",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q2026028",
+      "warId": "vietnam-war",
+      "name": "Operation Crimp",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 11.060833333,
+        "lng": 106.528611111
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q2026028",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q2237223",
+      "warId": "vietnam-war",
+      "name": "First Battle of Quảng Trị",
+      "date": "1972-03-30",
+      "location": {
+        "lat": 16.733,
+        "lng": 106.967
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q2237223",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 2025456.81282978
+    },
+    {
+      "id": "wd-Q2281540",
+      "warId": "vietnam-war",
+      "name": "Attack on Camp Holloway",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 13.983333333,
+        "lng": 108
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q2281540",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q2888227",
+      "warId": "vietnam-war",
+      "name": "Battle of Ban Me Thuot",
+      "date": "1975-03-03",
+      "location": {
+        "lat": 12.68,
+        "lng": 108.06
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q2888227",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q2889101",
+      "warId": "vietnam-war",
+      "name": "Battle of Lang Vei",
+      "date": "1968-02-06",
+      "location": {
+        "lat": 16.60972222,
+        "lng": 106.69611111
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q2889101",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q2889954",
+      "warId": "vietnam-war",
+      "name": "Battle of Saigon",
+      "date": "1968-01-30",
+      "location": {
+        "lat": 10.766944444,
+        "lng": 106.666944444
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q2889954",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q3381201",
+      "warId": "vietnam-war",
+      "name": "Battle of An Lao",
+      "date": "1964-12-07",
+      "location": {
+        "lat": 14.558333333,
+        "lng": 108.8
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q3381201",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q3381209",
+      "warId": "vietnam-war",
+      "name": "Battle of Kham Duc",
+      "date": "1968-05-10",
+      "location": {
+        "lat": 15.43819444,
+        "lng": 107.79690278
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q3381209",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q3616310",
+      "warId": "vietnam-war",
+      "name": "Battle of Phuoc Long",
+      "date": "1974-12-12",
+      "location": {
+        "lat": 11.85083333,
+        "lng": 106.99666667
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q3616310",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q3636297",
+      "warId": "vietnam-war",
+      "name": "Battle of Fire Support Base Ripcord",
+      "date": "1970-07-01",
+      "location": {
+        "lat": 16.446,
+        "lng": 107.191
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q3636297",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3804583.3333333298
+    },
+    {
+      "id": "wd-Q4273438",
+      "warId": "vietnam-war",
+      "name": "Battle of Kontum",
+      "date": "1972-05-26",
+      "location": {
+        "lat": 14.3561,
+        "lng": 108.008
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4273438",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 2025456.81282978
+    },
+    {
+      "id": "wd-Q4438360",
+      "warId": "vietnam-war",
+      "name": "New Year's Day Battle of 1968",
+      "date": "1968-01-01",
+      "location": {
+        "lat": 11.581,
+        "lng": 106.372
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4438360",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q4798235",
+      "warId": "vietnam-war",
+      "name": "Second Battle of Quảng Trị",
+      "date": "1972-06-28",
+      "location": {
+        "lat": 16.7333,
+        "lng": 106.967
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4798235",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 2025456.81282978
+    },
+    {
+      "id": "wd-Q4845763",
+      "warId": "vietnam-war",
+      "name": "Battle of Loc Ninh",
+      "date": "1972-04-04",
+      "location": {
+        "lat": 11.41888889,
+        "lng": 106.27027778
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4845763",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 2025456.81282978
+    },
+    {
+      "id": "wd-Q4870376",
+      "warId": "vietnam-war",
+      "name": "Battle of Ba Gia",
+      "date": "1965-05-28",
+      "location": {
+        "lat": 15.173,
+        "lng": 108.667
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4870376",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q4870406",
+      "warId": "vietnam-war",
+      "name": "Battle of Ban Houei Sane",
+      "date": "1968-01-23",
+      "location": {
+        "lat": 16.611,
+        "lng": 106.538
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4870406",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q4870486",
+      "warId": "vietnam-war",
+      "name": "Battle of Binh Ba",
+      "date": "1969-06-06",
+      "location": {
+        "lat": 10.59,
+        "lng": 107.23
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4870486",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3613395.8333333298
+    },
+    {
+      "id": "wd-Q4870789",
+      "warId": "vietnam-war",
+      "name": "Battle of Coral–Balmoral",
+      "date": "1968-05-12",
+      "location": {
+        "lat": 11.08,
+        "lng": 106.79
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4870789",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q4871074",
+      "warId": "vietnam-war",
+      "name": "Battle of Gang Toi",
+      "date": "1965-01-01",
+      "location": {
+        "lat": 11.06,
+        "lng": 106.97
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4871074",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      }
+    },
+    {
+      "id": "wd-Q4871194",
+      "warId": "vietnam-war",
+      "name": "Battle of Hat Dich",
+      "date": "1968-12-03",
+      "location": {
+        "lat": 10.65,
+        "lng": 107.15
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4871194",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    },
+    {
+      "id": "wd-Q4871478",
+      "warId": "vietnam-war",
+      "name": "Battle of Kompong Speu",
+      "date": "1970-06-12",
+      "location": {
+        "lat": 11.26,
+        "lng": 104.32
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4871478",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3804583.3333333298
+    },
+    {
+      "id": "wd-Q4871558",
+      "warId": "vietnam-war",
+      "name": "Battle of Lima Site 85",
+      "date": "1968-03-10",
+      "location": {
+        "lat": 20.446111111,
+        "lng": 103.714166666
+      },
+      "factions": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "summary": "Imported from Wikidata (battle entity).",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q4871558",
+        "fetchedAt": "2026-05-26T08:08:30.005Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "medium"
+      },
+      "financialCostEstimateUsd": 3546187.5
+    }
+  ],
+  "troopMovements": [
+    {
+      "id": "vn-ho-chi-minh-trail",
+      "warId": "vietnam-war",
+      "name": "Ho Chi Minh Trail Logistics Expansion",
+      "startDate": "1965-01-01",
+      "endDate": "1969-12-31",
+      "factionId": "north-vietnam",
+      "from": {
+        "lat": 18.1,
+        "lng": 105.5
+      },
+      "to": {
+        "lat": 14.4,
+        "lng": 107.8
+      },
+      "summary": "Sustained logistics movement through Laos and Cambodia into South Vietnam."
+    },
+    {
+      "id": "vn-easter-offensive",
+      "warId": "vietnam-war",
+      "name": "Easter Offensive Axis of Advance",
+      "startDate": "1972-03-30",
+      "endDate": "1972-10-22",
+      "factionId": "north-vietnam",
+      "from": {
+        "lat": 17,
+        "lng": 106.7
+      },
+      "to": {
+        "lat": 16.7,
+        "lng": 107.1
+      },
+      "summary": "Conventional offensive across multiple fronts in 1972."
+    }
+  ],
+  "historicalEvents": [
+    {
+      "id": "vn-gulf-tonkin",
+      "warId": "vietnam-war",
+      "name": "Gulf of Tonkin Resolution",
+      "date": "1964-08-07",
+      "location": {
+        "lat": 20.6,
+        "lng": 107.4
+      },
+      "type": "political",
+      "summary": "US congressional resolution that widened military authority."
+    },
+    {
+      "id": "vn-paris-peace",
+      "warId": "vietnam-war",
+      "name": "Paris Peace Accords",
+      "date": "1973-01-27",
+      "location": {
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      "type": "diplomatic",
+      "summary": "Agreement aimed at ending direct US military involvement."
+    },
+    {
+      "id": "vn-saigon-evacuation",
+      "warId": "vietnam-war",
+      "name": "Operation Frequent Wind",
+      "date": "1975-04-29",
+      "location": {
+        "lat": 10.8231,
+        "lng": 106.6297
+      },
+      "type": "social",
+      "summary": "Large-scale helicopter evacuation in Saigon before city capture."
+    },
+    {
+      "id": "wd-event-Q126703743",
+      "warId": "vietnam-war",
+      "name": "Buddhist demonstration in Hue 1993",
+      "date": "1993-05-24",
+      "location": {
+        "lat": 16.464722222,
+        "lng": 107.5875
+      },
+      "type": "political",
+      "summary": "Imported contextual event from Wikidata.",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q126703743",
+        "fetchedAt": "2026-05-26T08:08:30.517Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "wd-event-Q16688194",
+      "warId": "vietnam-war",
+      "name": "2014 China-Vietnam border shootout",
+      "date": "2014-04-18",
+      "location": {
+        "lat": 21.62472222,
+        "lng": 107.71669444
+      },
+      "type": "political",
+      "summary": "Imported contextual event from Wikidata.",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q16688194",
+        "fetchedAt": "2026-05-26T08:08:30.517Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "low"
+      }
+    }
+  ],
+  "weapons": [
+    {
+      "id": "m16",
+      "warId": "vietnam-war",
+      "name": "M16 Rifle",
+      "category": "Small Arms",
+      "factionsUsedBy": [
+        "south-vietnam-us"
+      ],
+      "description": "Standard US service rifle widely fielded in Vietnam.",
+      "firstUsedDate": "1964-01-01"
+    },
+    {
+      "id": "ak47",
+      "warId": "vietnam-war",
+      "name": "AK-47",
+      "category": "Small Arms",
+      "factionsUsedBy": [
+        "north-vietnam"
+      ],
+      "description": "Assault rifle commonly used by North Vietnamese forces.",
+      "firstUsedDate": "1950-01-01"
+    },
+    {
+      "id": "b52",
+      "warId": "vietnam-war",
+      "name": "B-52 Stratofortress",
+      "category": "Aircraft",
+      "factionsUsedBy": [
+        "south-vietnam-us"
+      ],
+      "description": "Long-range bomber used in strategic bombing campaigns.",
+      "firstUsedDate": "1965-06-18"
+    },
+    {
+      "id": "wd-weapon-Q1068348",
+      "warId": "vietnam-war",
+      "name": "Chauchat",
+      "category": "Military Equipment",
+      "factionsUsedBy": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "description": "light machine gun",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q1068348",
+        "fetchedAt": "2026-05-26T08:08:50.726Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "wd-weapon-Q484019",
+      "warId": "vietnam-war",
+      "name": "Browning M1919",
+      "category": "Military Equipment",
+      "factionsUsedBy": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "description": "medium machine gun",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q484019",
+        "fetchedAt": "2026-05-26T08:08:50.726Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "low"
+      }
+    },
+    {
+      "id": "wd-weapon-Q482506",
+      "warId": "vietnam-war",
+      "name": "M1917 Browning machine gun",
+      "category": "Military Equipment",
+      "factionsUsedBy": [
+        "north-vietnam",
+        "south-vietnam-us"
+      ],
+      "description": "heavy machine gun",
+      "provenance": {
+        "source": "wikidata",
+        "sourceRecordId": "http://www.wikidata.org/entity/Q482506",
+        "fetchedAt": "2026-05-26T08:08:50.726Z",
+        "license": "CC0 (Wikidata)",
+        "confidence": "low"
+      }
+    }
+  ],
+  "metadata": {
+    "warId": "vietnam-war",
+    "providerMode": "hybrid",
+    "generatedAt": "2026-05-26T08:08:50.727Z"
+  }
+}

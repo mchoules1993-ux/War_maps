@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.feb-outpost.nva-dead",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.feb-outpost.side-b",
+  "claimType": "loss-killed",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 150, "status": "known", "label": "February outpost action" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level incident only; do not aggregate into battle-level totals."
+}

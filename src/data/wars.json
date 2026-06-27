@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ww2-europe",
+    "name": "World War II (Europe)",
+    "startDate": "1939-09-01",
+    "endDate": "1945-05-08",
+    "description": "European theater subset focused on major campaigns, costs, and political milestones.",
+    "mapCenter": [50.1, 13.4],
+    "mapZoom": 4,
+    "factions": [
+      { "id": "allies", "name": "Allies", "color": "#4fd1c5" },
+      { "id": "axis", "name": "Axis", "color": "#f87171" }
+    ]
+  },
+  {
+    "id": "vietnam-war",
+    "name": "Vietnam War",
+    "startDate": "1955-11-01",
+    "endDate": "1975-04-30",
+    "description": "Focused Vietnam War timeline with key offensives, social impact, and diplomatic events.",
+    "mapCenter": [15.5, 107.8],
+    "mapZoom": 5,
+    "factions": [
+      { "id": "north-vietnam", "name": "North Vietnam", "color": "#f87171" },
+      { "id": "south-vietnam-us", "name": "South Vietnam / US", "color": "#60a5fa" }
+    ]
+  }
+]

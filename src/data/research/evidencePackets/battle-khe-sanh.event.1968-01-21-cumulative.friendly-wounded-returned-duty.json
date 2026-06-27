@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.1968-01-21-cumulative.friendly-wounded-returned-duty",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.1968-01-21-cumulative.side-a",
+  "claimType": "loss-wounded",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 38, "status": "known", "label": "returned to duty through 1968-01-21" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level cumulative incident only; do not aggregate into battle-level totals."
+}

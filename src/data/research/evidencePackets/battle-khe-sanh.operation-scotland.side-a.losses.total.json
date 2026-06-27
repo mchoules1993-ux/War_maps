@@ -1,0 +1,25 @@
+{
+  "id": "battle-khe-sanh.operation-scotland.side-a.losses.total",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.operation-scotland.side-a",
+  "claimType": "loss-total-military",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": {
+    "lossEstimate": {
+      "value": 1873,
+      "label": "total losses",
+      "status": "known",
+      "notes": "Derived from 205 KIA, 852 medevaced wounded, and 816 minor wounded."
+    }
+  },
+  "sourceRefs": [
+    "src-usmc-shore-khe-sanh-1969"
+  ],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Derived from 205 KIA plus 852 medevaced wounded plus 816 minor wounded. Operation Scotland only."
+}

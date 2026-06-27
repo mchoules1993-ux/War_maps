@@ -1,0 +1,68 @@
+[
+  {
+    "id": "t34",
+    "warId": "ww2-europe",
+    "name": "T-34",
+    "category": "Tank",
+    "factionsUsedBy": ["allies"],
+    "description": "Soviet medium tank central to Eastern Front operations.",
+    "firstUsedDate": "1940-01-01",
+    "sourceRefs": [{ "id": "src-curated-ww2-weapons", "name": "War Maps curated WWII weapons sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Prototype source placeholder for weapon taxonomy.", "dateAccessed": "2026-05-26" }],
+    "citations": [{ "id": "src-curated-ww2-weapons", "name": "War Maps curated WWII weapons sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Prototype source placeholder for weapon taxonomy.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "panzer-iv",
+    "warId": "ww2-europe",
+    "name": "Panzer IV",
+    "category": "Tank",
+    "factionsUsedBy": ["axis"],
+    "description": "German medium tank deployed across many European campaigns.",
+    "firstUsedDate": "1939-09-01",
+    "sourceRefs": [{ "id": "src-curated-ww2-weapons", "name": "War Maps curated WWII weapons sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Prototype source placeholder for weapon taxonomy.", "dateAccessed": "2026-05-26" }],
+    "citations": [{ "id": "src-curated-ww2-weapons", "name": "War Maps curated WWII weapons sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Prototype source placeholder for weapon taxonomy.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "katyusha",
+    "warId": "ww2-europe",
+    "name": "Katyusha Rocket Launcher",
+    "category": "Artillery",
+    "factionsUsedBy": ["allies"],
+    "description": "Truck-mounted multiple rocket launcher used for saturation fire.",
+    "firstUsedDate": "1941-07-14",
+    "sourceRefs": [{ "id": "src-curated-ww2-weapons", "name": "War Maps curated WWII weapons sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Prototype source placeholder for weapon taxonomy.", "dateAccessed": "2026-05-26" }],
+    "citations": [{ "id": "src-curated-ww2-weapons", "name": "War Maps curated WWII weapons sample", "url": "https://www.nationalww2museum.org/", "type": "curated-sample", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Prototype source placeholder for weapon taxonomy.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "m16",
+    "warId": "vietnam-war",
+    "name": "M16 Rifle",
+    "category": "Small Arms",
+    "factionsUsedBy": ["south-vietnam-us"],
+    "description": "Standard US service rifle widely fielded in Vietnam.",
+    "firstUsedDate": "1964-01-01",
+    "sourceRefs": [{ "id": "src-academic-books-datasets", "name": "Academic books and datasets placeholder", "url": "https://www.worldcat.org/", "type": "academic-dataset", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for future book-backed weapon context with page references.", "dateAccessed": "2026-05-26" }],
+    "citations": [{ "id": "src-academic-books-datasets", "name": "Academic books and datasets placeholder", "url": "https://www.worldcat.org/", "type": "academic-dataset", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for future book-backed weapon context with page references.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "ak47",
+    "warId": "vietnam-war",
+    "name": "AK-47",
+    "category": "Small Arms",
+    "factionsUsedBy": ["north-vietnam"],
+    "description": "Assault rifle commonly used by North Vietnamese forces.",
+    "firstUsedDate": "1950-01-01",
+    "sourceRefs": [{ "id": "src-academic-books-datasets", "name": "Academic books and datasets placeholder", "url": "https://www.worldcat.org/", "type": "academic-dataset", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for future book-backed weapon context with page references.", "dateAccessed": "2026-05-26" }],
+    "citations": [{ "id": "src-academic-books-datasets", "name": "Academic books and datasets placeholder", "url": "https://www.worldcat.org/", "type": "academic-dataset", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for future book-backed weapon context with page references.", "dateAccessed": "2026-05-26" }]
+  },
+  {
+    "id": "b52",
+    "warId": "vietnam-war",
+    "name": "B-52 Stratofortress",
+    "category": "Aircraft",
+    "factionsUsedBy": ["south-vietnam-us"],
+    "description": "Long-range bomber used in strategic bombing campaigns.",
+    "firstUsedDate": "1965-06-18",
+    "sourceRefs": [{ "id": "src-nara-vietnam-war-guide", "name": "U.S. National Archives: Vietnam War records guide", "url": "https://www.archives.gov/research/vietnam-war", "type": "official-archive", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for archive-backed air campaign source mapping.", "dateAccessed": "2026-05-26" }],
+    "citations": [{ "id": "src-nara-vietnam-war-guide", "name": "U.S. National Archives: Vietnam War records guide", "url": "https://www.archives.gov/research/vietnam-war", "type": "official-archive", "confidence": "medium", "isEstimate": false, "contested": false, "methodologyNotes": "Placeholder for archive-backed air campaign source mapping.", "dateAccessed": "2026-05-26" }]
+  }
+]

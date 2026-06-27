@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.1968-01-20-hill-881n.friendly-wounded",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.1968-01-20-hill-881n.side-a",
+  "claimType": "loss-wounded",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 35, "status": "known", "label": "Hill 881N incident" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level casualty incident only; do not aggregate into battle-level totals."
+}

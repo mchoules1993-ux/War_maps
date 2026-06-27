@@ -1,0 +1,103 @@
+{
+  "id": "ww2-europe-poc",
+  "name": "World War II (Europe Theater PoC)",
+  "startDate": "1939-09-01",
+  "endDate": "1945-05-08",
+  "description": "Focused Europe subset with representative battles, campaigns, casualties, production, and political milestones.",
+  "mapCenter": [50.0, 12.0],
+  "mapZoom": 4,
+  "factions": [
+    { "id": "allies", "name": "Allies", "color": "#5de4c7" },
+    { "id": "axis", "name": "Axis", "color": "#ff6b6b" }
+  ],
+  "events": [
+    {
+      "id": "inv-poland",
+      "type": "troopMovements",
+      "title": "Invasion of Poland",
+      "date": "1939-09-01",
+      "description": "German forces crossed into Poland, triggering the start of war in Europe.",
+      "geometryType": "line",
+      "coordinates": [[52.4, 14.6], [52.2, 17.0], [52.0, 19.0]],
+      "details": ["Blitzkrieg tactics", "Rapid armored advance"]
+    },
+    {
+      "id": "battle-britain",
+      "type": "battles",
+      "title": "Battle of Britain",
+      "date": "1940-07-10",
+      "description": "Air campaign over the UK with strategic implications for invasion plans.",
+      "geometryType": "area",
+      "center": [51.5, -0.1],
+      "radiusKm": 260
+    },
+    {
+      "id": "mil-cas-stalingrad",
+      "type": "militaryCasualties",
+      "title": "Military Losses at Stalingrad",
+      "date": "1943-02-02",
+      "description": "One of the deadliest battles in history with massive military casualties.",
+      "geometryType": "point",
+      "coordinates": [48.71, 44.51],
+      "value": 1800000
+    },
+    {
+      "id": "civ-cas-warsaw",
+      "type": "civilianCasualties",
+      "title": "Warsaw Civilian Casualties",
+      "date": "1944-10-02",
+      "description": "Large-scale civilian losses during suppression of the Warsaw Uprising.",
+      "geometryType": "point",
+      "coordinates": [52.23, 21.01],
+      "value": 150000
+    },
+    {
+      "id": "weapons-tank-production",
+      "type": "weaponsMunitions",
+      "title": "Soviet Tank Production Surge",
+      "date": "1943-12-01",
+      "description": "Industrial mobilization accelerated armored vehicle output.",
+      "geometryType": "point",
+      "coordinates": [55.75, 37.61],
+      "value": 24000,
+      "details": ["Approximate annual output marker", "T-34 centered production"]
+    },
+    {
+      "id": "finance-lend-lease",
+      "type": "financialCosts",
+      "title": "Lend-Lease Peak Spending",
+      "date": "1944-01-01",
+      "description": "High wartime financing and logistics support across allied nations.",
+      "geometryType": "point",
+      "coordinates": [38.9, -77.03],
+      "value": 45
+    },
+    {
+      "id": "political-yalta",
+      "type": "politicalEvents",
+      "title": "Yalta Conference",
+      "date": "1945-02-04",
+      "description": "Allied leaders met to discuss post-war Europe and governance.",
+      "geometryType": "point",
+      "coordinates": [44.5, 34.17]
+    },
+    {
+      "id": "d-day",
+      "type": "battles",
+      "title": "Normandy Landings (D-Day)",
+      "date": "1944-06-06",
+      "description": "Amphibious operation opened the Western Front in occupied Europe.",
+      "geometryType": "line",
+      "coordinates": [[50.1, -1.6], [49.6, -0.9], [49.5, -0.4]]
+    }
+  ],
+  "timelineSummary": [
+    { "date": "1939-12-31", "militaryCasualties": 450000, "civilianCasualties": 70000, "financialCostBillionUSD": 25 },
+    { "date": "1940-12-31", "militaryCasualties": 900000, "civilianCasualties": 160000, "financialCostBillionUSD": 60 },
+    { "date": "1941-12-31", "militaryCasualties": 2700000, "civilianCasualties": 600000, "financialCostBillionUSD": 140 },
+    { "date": "1942-12-31", "militaryCasualties": 5200000, "civilianCasualties": 1400000, "financialCostBillionUSD": 220 },
+    { "date": "1943-12-31", "militaryCasualties": 7600000, "civilianCasualties": 2200000, "financialCostBillionUSD": 300 },
+    { "date": "1944-12-31", "militaryCasualties": 9800000, "civilianCasualties": 3300000, "financialCostBillionUSD": 360 },
+    { "date": "1945-05-08", "militaryCasualties": 11200000, "civilianCasualties": 4500000, "financialCostBillionUSD": 390 }
+  ]
+}

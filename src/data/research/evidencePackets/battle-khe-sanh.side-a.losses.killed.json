@@ -1,0 +1,25 @@
+{
+  "id": "battle-khe-sanh.side-a.losses.killed",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.side-a",
+  "claimType": "loss-killed",
+  "status": "draft",
+  "claimStatus": "contested",
+  "confidence": "low",
+  "proposedValue": {
+    "lossEstimate": {
+      "status": "contested",
+      "label": "needs scope review"
+    }
+  },
+  "sourceRefs": [],
+  "contextualSourceRefs": [
+    "src-usmc-shore-khe-sanh-1969",
+    "src-brush-khe-sanh-casualty-analysis-2007"
+  ],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Flat battle-level packet blocked until scope fields are explicit.",
+  "uncertaintyNotes": "Casualty count changes depending on whether the scope is Operation Scotland, the 77-day siege, Operation Pegasus, Scotland II, or the wider Route 9–Khe Sanh battlefield."
+}

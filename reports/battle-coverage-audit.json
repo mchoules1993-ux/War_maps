@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-05-26T12:44:04.797Z",
+  "totals": {
+    "battlesInJson": 6,
+    "battlesMissingCoordinates": [],
+    "battlesMissingDates": [],
+    "battlesMissingWarId": [],
+    "vietnamBattleCount": 3,
+    "ww2BattleCount": 3
+  },
+  "perWar": [
+    {
+      "warId": "ww2-europe",
+      "repositoryBattles": 3,
+      "apiBattles": 3,
+      "projectedBattleMarkers": 3,
+      "timelineHidden": 2,
+      "sourceEvidenceIncomplete": 3,
+      "tierHidden": 0,
+      "placeholderOrUnreviewed": 3,
+      "reviewedOrPartiallyReviewed": 0
+    },
+    {
+      "warId": "vietnam-war",
+      "repositoryBattles": 3,
+      "apiBattles": 3,
+      "projectedBattleMarkers": 3,
+      "timelineHidden": 2,
+      "sourceEvidenceIncomplete": 3,
+      "tierHidden": 0,
+      "placeholderOrUnreviewed": 3,
+      "reviewedOrPartiallyReviewed": 0
+    }
+  ],
+  "diagnosis": {
+    "likelyCause": "Battle roster currently has only six records in src/data/battles.json (three per war). No truth gate is removing additional roster battles."
+  }
+}

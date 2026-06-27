@@ -1,0 +1,1933 @@
+{
+  "generatedAt": "2026-05-26T12:42:36.116Z",
+  "summary": {
+    "recordsAudited": 54,
+    "verifiedClaims": 0,
+    "contextOnlyClaims": 164,
+    "unverifiedClaims": 0,
+    "failures": 0
+  },
+  "records": [
+    {
+      "file": "src/data/battles.json",
+      "id": "ww2-stalingrad",
+      "name": "Battle of Stalingrad",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "cost",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battles.json",
+      "id": "ww2-normandy",
+      "name": "Normandy Landings",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "cost",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battles.json",
+      "id": "ww2-berlin",
+      "name": "Battle of Berlin",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        },
+        {
+          "claimType": "cost",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battles.json",
+      "id": "vn-tet-hue",
+      "name": "Battle of Hue",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "cost",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battles.json",
+      "id": "vn-khe-sanh",
+      "name": "Battle of Khe Sanh",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "cost",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battles.json",
+      "id": "vn-xuan-loc",
+      "name": "Battle of Xuan Loc",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        },
+        {
+          "claimType": "cost",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "ww2-operation-bagration",
+      "name": "Operation Bagration Advance",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "ww2-german-ardennes",
+      "name": "Ardennes Counteroffensive",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "vn-ho-chi-minh-trail",
+      "name": "Ho Chi Minh Trail Logistics Expansion",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "vn-tet-coordinated-attacks",
+      "name": "Tet Offensive Coordinated Attacks",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "vn-cambodian-incursion",
+      "name": "Cambodian Incursion",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "vn-easter-offensive",
+      "name": "Easter Offensive Axis of Advance",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/troopMovements.json",
+      "id": "vn-final-offensive",
+      "name": "Final Offensive Toward Saigon",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-movements"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "movement",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-movements"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "ww2-yalta",
+      "name": "Yalta Conference",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "ww2-ve-day",
+      "name": "Victory in Europe Day",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "ww2-war-bonds",
+      "name": "War Bond Campaign Expansion",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-gulf-tonkin",
+      "name": "Gulf of Tonkin Resolution",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-plain-of-jars",
+      "name": "Plain of Jars Campaigns",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-laos-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-operation-menu",
+      "name": "Operation Menu Bombing Campaign",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-cambodia-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-cambodia-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-cambodia-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-cambodia-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-cambodia-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-lam-son-719",
+      "name": "Operation Lam Son 719",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-laos-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-laos-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-paris-peace",
+      "name": "Paris Peace Accords",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-saigon-evacuation",
+      "name": "Operation Frequent Wind",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-vn-events"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-vn-events"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-geneva-accords",
+      "name": "Geneva Accords Context",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-academic-books-datasets"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-us-marines-da-nang",
+      "name": "U.S. Marines Land at Da Nang",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-vietnamization",
+      "name": "Vietnamization Policy Announced",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-academic-books-datasets"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/historicalEvents.json",
+      "id": "vn-pow-mia-context",
+      "name": "POW/MIA Records Context",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-loc-pow-mia"
+      ],
+      "claims": [
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-loc-pow-mia"
+          ]
+        },
+        {
+          "claimType": "location",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-loc-pow-mia"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-loc-pow-mia"
+          ]
+        },
+        {
+          "claimType": "context",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-loc-pow-mia"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/weapons.json",
+      "id": "t34",
+      "name": "T-34",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-weapons"
+      ],
+      "claims": [
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        },
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/weapons.json",
+      "id": "panzer-iv",
+      "name": "Panzer IV",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-weapons"
+      ],
+      "claims": [
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        },
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/weapons.json",
+      "id": "katyusha",
+      "name": "Katyusha Rocket Launcher",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-curated-ww2-weapons"
+      ],
+      "claims": [
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        },
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-curated-ww2-weapons"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/weapons.json",
+      "id": "m16",
+      "name": "M16 Rifle",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-academic-books-datasets"
+      ],
+      "claims": [
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/weapons.json",
+      "id": "ak47",
+      "name": "AK-47",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-academic-books-datasets"
+      ],
+      "claims": [
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-academic-books-datasets"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/weapons.json",
+      "id": "b52",
+      "name": "B-52 Stratofortress",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "weapon",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "date",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "summary",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-tet-hue",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-vn-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-vn-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-khe-sanh",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-vn-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-vn-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-xuan-loc",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-vn-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-vn-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-gulf-tonkin",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-non-casualty"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-non-casualty"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-plain-of-jars",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-laos-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-laos-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-operation-menu",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-cambodia-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-cambodia-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-lam-son-719",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-laos-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-laos-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-paris-peace",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-non-casualty"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-non-casualty"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-saigon-evacuation",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-non-casualty"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-non-casualty"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-tet-coordinated-attacks",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-vn-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-vn-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-cambodian-incursion",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-cambodia-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-cambodia-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-ho-chi-minh-trail",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-route-classification"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-route-classification"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-easter-offensive",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-vn-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-vn-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/casualties.json",
+      "id": "cas-vn-final-offensive",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-cas-vn-curated"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-cas-vn-curated"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-tet-hue-nva-vc",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-tet-hue-us-arvn",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-dcas-vietnam-conflict-extract",
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-dcas-vietnam-conflict-extract",
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-dcas-vietnam-conflict-extract",
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-khe-sanh-nva",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-khe-sanh-us",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-dcas-vietnam-conflict-extract",
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-dcas-vietnam-conflict-extract",
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-dcas-vietnam-conflict-extract",
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-xuan-loc-pavn",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-xuan-loc-arvn",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-nara-vietnam-war-guide"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-operation-menu-us",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-nara-vietnam-war-guide",
+        "src-vietnamese-official-placeholder"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide",
+            "src-vietnamese-official-placeholder"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide",
+            "src-vietnamese-official-placeholder"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "src/data/battleParticipants.json",
+      "id": "part-vn-saigon-evacuation-us-sv",
+      "evidenceSourceRefs": [],
+      "contextualSourceRefs": [
+        "src-war-maps-participant-placeholder",
+        "src-nara-vietnam-war-guide",
+        "src-loc-pow-mia"
+      ],
+      "claims": [
+        {
+          "claimType": "casualty",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide",
+            "src-loc-pow-mia"
+          ]
+        },
+        {
+          "claimType": "participant",
+          "status": "context-only",
+          "supportingSourceRefIds": [],
+          "contextualSourceRefIds": [
+            "src-war-maps-participant-placeholder",
+            "src-nara-vietnam-war-guide",
+            "src-loc-pow-mia"
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

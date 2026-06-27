@@ -1,0 +1,16 @@
+{
+  "id": "battle-khe-sanh.event.1968-04-04-shelling.marine-killed",
+  "targetType": "battle",
+  "targetId": "vn-khe-sanh",
+  "participantSideId": "battle-khe-sanh.event.1968-04-04-shelling.side-a",
+  "claimType": "loss-killed",
+  "status": "reviewed",
+  "claimStatus": "known",
+  "confidence": "high",
+  "proposedValue": { "lossEstimate": { "value": 9, "status": "known", "label": "night-before shelling footnote" } },
+  "sourceRefs": ["src-usmc-shore-khe-sanh-1969"],
+  "contextualSourceRefs": [],
+  "reviewedBy": "manual-research",
+  "reviewedAt": "2026-05-26",
+  "methodologyNotes": "Event-level shelling incident footnote only; do not aggregate into battle-level totals."
+}
